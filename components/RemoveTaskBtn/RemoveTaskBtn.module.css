@@ -1,0 +1,10 @@
+.btn{
+    background-color: hsla(0, 45%, 42%, 0.9);
+    color: #fff;
+    padding: 3px 4px;
+    display: grid;
+    place-content: center;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}

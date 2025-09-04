@@ -1,0 +1,16 @@
+.navBar{
+    display: flex;
+    height: 10%;
+    align-items: center;
+    column-gap: 2%;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+.navInput{
+    flex: 1;
+    height: 40%;
+    border: none;
+    border-radius: 3px;
+    padding-left: 1%;
+}

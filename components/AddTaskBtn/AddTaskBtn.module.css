@@ -1,0 +1,17 @@
+
+
+.addTaskBtn{
+    height: 40%;
+    padding: 0 1.5%;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background-color: hsl(120, 84%, 34%);
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+.addTaskBtn:hover{
+    background-color: transparent;
+    color: hsl(240, 86%, 66%);
+}
